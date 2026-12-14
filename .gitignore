@@ -1,0 +1,6 @@
+# Local tooling (preview server config)
+.claude/
+# OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store

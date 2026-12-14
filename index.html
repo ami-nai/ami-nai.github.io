@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- ✏️ EDIT: page title + description shown in search results and link previews -->
+  <title>Md. Shahriar Alam · Mobile &amp; Full-Stack Developer</title>
+  <meta name="description" content="Md. Shahriar Alam, a mobile and full-stack developer in Chattogram, Bangladesh. Flutter and web apps, from a matrimony platform serving 1,350+ users to an expense tracker on Google Play.">
+  <meta property="og:title" content="Md. Shahriar Alam · Mobile &amp; Full-Stack Developer">
+  <meta property="og:description" content="Flutter and web apps, from a matrimony platform serving 1,350+ users to an expense tracker on Google Play.">
+  <!-- Link previews (LinkedIn, WhatsApp, X…) need absolute URLs: update these if the address changes -->
+  <link rel="canonical" href="https://ami-nai.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ami-nai.github.io/">
+  <meta property="og:image" content="https://ami-nai.github.io/assets/avatar.jpg">
+  <meta property="og:image:alt" content="Portrait of Md. Shahriar Alam">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#f7f7f3">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500..700&family=Geist:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    // Queue the arrival animation before first paint (skipped for reduced motion).
+    // Failsafe: if script.js never runs, reveal the page anyway.
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('intro');
+      setTimeout(function () {
+        if (!window.__introStarted) document.documentElement.classList.remove('intro');
+      }, 2500);
+    }
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to work</a>
+
+  <header class="site-header">
+    <div class="header-glass" aria-hidden="true"></div>
+    <!-- ✏️ EDIT: your name as it appears top-left -->
+    <a class="signature" href="#top"><span class="signature-text">Shahriar</span></a>
+
+    <button class="about-button" type="button" data-open-about aria-haspopup="dialog" aria-controls="about">
+      <img class="avatar" src="assets/avatar.jpg" alt="" width="46" height="46">
+      <span class="wave" aria-hidden="true">👋</span>
+      <span class="avatar-greeting" aria-hidden="true">Hey! More about me</span>
+      <span class="sr-only">About Shahriar</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- Opening: stays put while the work slides up over it -->
+    <section class="opening" aria-labelledby="opening-title">
+      <div class="opening-inner">
+        <!-- Faces of the people quoted further down the page (filled in by script.js).
+             Hover or click one to read what they said. -->
+        <div class="peer-faces" role="group" aria-label="Kind words from people I’ve worked with"></div>
+
+        <div class="peer-stack" role="region" aria-label="Quote">
+          <span class="peer-back peer-back-1" aria-hidden="true"></span>
+          <span class="peer-back peer-back-2" aria-hidden="true"></span>
+          <figure class="peer-pop" aria-live="polite">
+            <blockquote></blockquote>
+            <figcaption><span></span><strong></strong></figcaption>
+            <span class="peer-label">
+              <svg class="peer-seal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.8-5"/></svg>
+              <span>peer approved</span>
+              <svg class="peer-squiggle" viewBox="0 0 120 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5.5C22 2.5 46 6.5 68 4s36-1 50-1.5"/></svg>
+            </span>
+          </figure>
+          <button class="peer-next" type="button" aria-label="Show another quote">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m9.5 9.5 5 5m0-5-5 5"/></svg>
+          </button>
+        </div>
+
+        <!-- ✏️ EDIT: your headline. The second line cycles through the phrases;
+             add/remove <span class="rotating-phrase"> lines freely.
+             Icons available: icon-ring, icon-square, icon-triangle, icon-blob -->
+        <div class="opening-content">
+          <h1 id="opening-title">
+            <span class="opening-line">I build mobile and web apps</span>
+            <span class="rotator">
+              <span class="rotating-phrase">that feel <i class="phrase-icon icon-ring"></i> effortless.</span>
+              <span class="rotating-phrase">that <i class="phrase-icon icon-square"></i> just work.</span>
+              <span class="rotating-phrase">people <i class="phrase-icon icon-triangle"></i> love to use.</span>
+              <span class="rotating-phrase">that feel <i class="phrase-icon icon-blob"></i> obvious.</span>
+            </span>
+          </h1>
+        </div>
+
+        <a class="opening-scroll" href="#work" aria-label="Scroll to my work">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <div class="page-flow">
+      <!-- ✏️ EDIT: your projects. The deck pins while you
+           scroll and each card peels away to show the next. For each card set:
+           data-title, data-company (shown beside the title), data-meta (small pill, bottom right),
+           the gradient (--a/--b/--c) and accent (--accent), and the link in href.
+           Screenshots live in assets/projects/. A phone screen is <div class="screen screen-1"><img …></div>
+           (screen-2 for a second phone, screen-solo for one centred phone); a website is the
+           <div class="browser"> block. Without screenshots, a sketched <div class="ui"> placeholder still works.
+           A card with data-private and a <div class="card-front"> (not <a>) isn't clickable. -->
+      <section class="work" id="work" aria-label="Selected work">
+        <div class="deck-scroller">
+          <div class="deck-sticky">
+            <div class="deck-region">
+              <div class="deck" tabindex="0" aria-roledescription="card deck" aria-label="Projects. Scroll, or use the arrow keys, to move through them.">
+
+                <article class="card" data-title="Marriage Care BD" data-company="Anilon Devs" data-meta="Vue.js · FastAPI · PostgreSQL"
+                  style="--a:#f3dcd4; --b:#f9ede8; --c:#e8c3b9; --accent:#b3262e">
+                  <a class="card-front" href="https://www.marriagecarebd.com" target="_blank" rel="noopener">
+                    <div class="tilt">
+                      <div class="browser">
+                        <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>marriagecarebd.com</span></div>
+                        <img src="assets/projects/marriagecarebd-home.jpg" alt="" loading="lazy">
+                      </div>
+                    </div>
+                  </a>
+                </article>
+
+                <article class="card" data-title="Hishab" data-company="Expense tracker" data-meta="Flutter · Riverpod · SQLite"
+                  style="--a:#cfeedd; --b:#e9f6ee; --c:#b8e3ca; --accent:#22b55f">
+                  <a class="card-front" href="https://play.google.com/store/apps/details?id=com.anilondevs.hishab" target="_blank" rel="noopener">
+                    <div class="tilt">
+                      <div class="screen screen-1"><img src="assets/projects/hishab-home.jpg" alt="" loading="lazy"></div>
+                      <div class="screen screen-2"><img src="assets/projects/hishab-analytics.jpg" alt="" loading="lazy"></div>
+                    </div>
+                  </a>
+                </article>
+
+                <article class="card card-dark" data-title="Deening" data-company="Prayer tracker" data-meta="Flutter · FastAPI · PostgreSQL"
+                  style="--a:#1c2440; --b:#28335c; --c:#141a30; --accent:#e2b65b">
+                  <a class="card-front" href="https://github.com/ami-nai/deening" target="_blank" rel="noopener">
+                    <div class="tilt">
+                      <div class="screen screen-1"><img src="assets/projects/deening-fajr.jpg" alt="" loading="lazy"></div>
+                      <div class="screen screen-2"><img src="assets/projects/deening-isha.jpg" alt="" loading="lazy"></div>
+                    </div>
+                  </a>
+                </article>
+
+                <!-- Private repository, so this card isn't a link -->
+                <article class="card card-alt" data-title="Tajweed error detection" data-company="Recitation feedback" data-meta="Flutter · PyTorch · wav2vec 2.0" data-private
+                  style="--a:#cfe8e3; --b:#e6f3f0; --c:#b6dbd3; --accent:#0f7a6c">
+                  <div class="card-front">
+                    <div class="tilt">
+                      <div class="screen screen-1"><img src="assets/projects/tajweed-results.jpg" alt="" loading="lazy"></div>
+                      <div class="screen screen-2"><img src="assets/projects/tajweed-words.jpg" alt="" loading="lazy"></div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="card card-light-frame" data-title="Alfaz" data-company="Arabic ↔ Bangla vocabulary" data-meta="React · Supabase · Vercel"
+                  style="--a:#e4e1cb; --b:#f1efe3; --c:#d3cfb2; --accent:#33432f">
+                  <a class="card-front" href="https://alfaz-pi.vercel.app" target="_blank" rel="noopener">
+                    <div class="tilt">
+                      <div class="browser">
+                        <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>alfaz-pi.vercel.app</span></div>
+                        <img src="assets/projects/alfaz-words.jpg" alt="" loading="lazy">
+                      </div>
+                    </div>
+                  </a>
+                </article>
+
+                <article class="card card-alt" data-title="Speech-to-text with diarization" data-company="Live transcription" data-meta="Flutter · Speechmatics · WebSocket"
+                  style="--a:#dcd6f5; --b:#ece8fb; --c:#c9c0ee; --accent:#7045ff">
+                  <a class="card-front" href="https://github.com/ami-nai/speech-to-text-diarization-recording" target="_blank" rel="noopener">
+                    <div class="tilt">
+                      <div class="screen screen-solo"><img src="assets/projects/diarization-live.jpg" alt="" loading="lazy"></div>
+                    </div>
+                  </a>
+                </article>
+              </div>
+
+              <div class="deck-controls">
+                <button class="deck-prev" type="button" aria-label="Previous project">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+                </button>
+                <button class="view-toggle" type="button" aria-pressed="false" aria-label="Show all projects in a grid">
+                  <svg class="icon-grid" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>
+                  <svg class="icon-stack" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2.4"/><path d="M6.5 6h11M9 3h6"/></svg>
+                </button>
+                <button class="deck-next" type="button" aria-label="Next project">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </button>
+              </div>
+              <p class="deck-status sr-only" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ✏️ EDIT: invitation into the About overlay -->
+      <section class="finale" aria-labelledby="finale-title">
+        <div class="finale-content">
+          <img class="finale-portrait" src="assets/avatar.jpg" alt="" width="72" height="72">
+          <p class="eyebrow">How I got here</p>
+          <h2 class="finale-statement" id="finale-title">There’s more to the story than the screens.</h2>
+          <p>Where I’ve been, how I like to work, and what I’m best at.</p>
+          <button class="pill-button" type="button" data-open-about>
+            Explore my background
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ✏️ EDIT: real quotes from colleagues, managers, clients (add or remove cards freely).
+           The first four also become the little faces at the top of the page; their initials
+           come from the name. For a headshot instead, add data-photo="assets/name.jpg" to the <figure>.
+           HIDDEN FOR NOW: while this section has the `hidden` attribute, it and the faces + quote
+           card at the top of the page are all left out. Delete `hidden` once the quotes are real. -->
+      <section class="peers" aria-labelledby="peers-title" hidden>
+        <h2 class="peers-title" id="peers-title">From the people I’ve worked with</h2>
+
+        <div class="peer-row" tabindex="0" aria-label="Testimonials. Use the arrow keys to move between them.">
+          <figure class="peer-card">
+            <span class="peer-label">
+              <svg class="peer-seal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.8-5"/></svg>
+              <span>peer approved</span>
+              <svg class="peer-squiggle" viewBox="0 0 120 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5.5C22 2.5 46 6.5 68 4s36-1 50-1.5"/></svg>
+            </span>
+            <blockquote>“Replace this with a quote from a manager or lead — ideally something specific about the impact of your work.”</blockquote>
+            <figcaption><span>Manager’s name · Role</span><strong>Company</strong></figcaption>
+          </figure>
+
+          <figure class="peer-card">
+            <span class="peer-label">
+              <svg class="peer-seal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.8-5"/></svg>
+              <span>peer approved</span>
+              <svg class="peer-squiggle" viewBox="0 0 120 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5.5C22 2.5 46 6.5 68 4s36-1 50-1.5"/></svg>
+            </span>
+            <blockquote>“A teammate’s words about what it’s like to collaborate with you go here. Specific beats glowing.”</blockquote>
+            <figcaption><span>Teammate’s name · Role</span><strong>Company</strong></figcaption>
+          </figure>
+
+          <figure class="peer-card">
+            <span class="peer-label">
+              <svg class="peer-seal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.8-5"/></svg>
+              <span>peer approved</span>
+              <svg class="peer-squiggle" viewBox="0 0 120 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5.5C22 2.5 46 6.5 68 4s36-1 50-1.5"/></svg>
+            </span>
+            <blockquote>“Performance reviews and LinkedIn recommendations are great sources. Pick the lines that show how you think.”</blockquote>
+            <figcaption><span>Engineer’s name · Role</span><strong>Company</strong></figcaption>
+          </figure>
+
+          <figure class="peer-card">
+            <span class="peer-label">
+              <svg class="peer-seal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.8-5"/></svg>
+              <span>peer approved</span>
+              <svg class="peer-squiggle" viewBox="0 0 120 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5.5C22 2.5 46 6.5 68 4s36-1 50-1.5"/></svg>
+            </span>
+            <blockquote>“Keep each quote to one or two sentences. The best ones sound like a person, not a reference letter.”</blockquote>
+            <figcaption><span>Client’s name · Role</span><strong>Company</strong></figcaption>
+          </figure>
+
+          <figure class="peer-card">
+            <span class="peer-label">
+              <svg class="peer-seal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.8-5"/></svg>
+              <span>peer approved</span>
+              <svg class="peer-squiggle" viewBox="0 0 120 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5.5C22 2.5 46 6.5 68 4s36-1 50-1.5"/></svg>
+            </span>
+            <blockquote>“Mix perspectives — an engineer, a PM, a client — so the picture of how you work feels complete.”</blockquote>
+            <figcaption><span>PM’s name · Role</span><strong>Company</strong></figcaption>
+          </figure>
+        </div>
+
+        <div class="peer-controls">
+          <button class="peer-prev" type="button" aria-label="Previous testimonial">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+          </button>
+          <button class="peer-toggle" type="button" aria-label="Pause testimonials">
+            <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+            <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12l10-6z"/></svg>
+            <span class="peer-count">1 / 5</span>
+          </button>
+          <button class="peer-next-card" type="button" aria-label="Next testimonial">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ✏️ EDIT: your links. Put your résumé at assets/resume.pdf (or change the href). -->
+      <nav class="home-footer" aria-label="More about me">
+        <button class="pill-button" type="button" data-open-about>
+          About me
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </button>
+        <a class="pill-button" href="mailto:amishahriar27@gmail.com">
+          Email me
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+        <a class="pill-button" href="assets/resume.pdf" target="_blank" rel="noopener">
+          Résumé
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+        <a class="pill-button" href="https://www.linkedin.com/in/md-shahriar-alam-3a4467291/" target="_blank" rel="noopener">
+          LinkedIn
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </nav>
+
+      <footer class="site-footer">
+        <span>© <span data-year>2026</span> Shahriar</span>
+        <div>
+          <button type="button" class="link-button" data-open-about>About</button>
+          <a href="#top">Back to top
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+          </a>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- ==================================================================
+       About: orange spills out of the avatar (top right) and covers the page
+       ================================================================== -->
+  <dialog class="about" id="about" aria-labelledby="about-title">
+    <div class="about-dim" aria-hidden="true"></div>
+    <div class="about-backdrop" aria-hidden="true"></div>
+    <div class="spill" aria-hidden="true">
+      <span class="spill-blob"></span>
+      <span class="spill-blob"></span>
+      <span class="spill-blob"></span>
+      <span class="spill-blob"></span>
+    </div>
+
+    <div class="about-scroll">
+      <article class="about-body">
+        <div class="about-hero">
+          <!-- ✏️ EDIT: drop your photo in assets/ and point src at it (square works best).
+               Also update the avatar <img> in the header and the one in "How I got here". -->
+          <button class="portrait" type="button" aria-label="Replay the greeting">
+            <img src="assets/avatar.jpg" alt="Portrait of Shahriar" width="80" height="80">
+          </button>
+          <h2 class="hero-title" id="about-title">
+            <span class="hero-title-text">Hi, I’m Shahriar.</span>
+          </h2>
+        </div>
+
+        <!-- ✏️ EDIT: a few short paragraphs in your own voice -->
+        <div class="about-bio" data-about-reveal>
+          <p>I’m a mobile and full-stack developer based in Chattogram, Bangladesh. I mostly build in Flutter, with FastAPI, PostgreSQL or Supabase behind it, and I’ve shipped apps for a hospital and for a matrimony platform that serves 1,350+ users.</p>
+          <p>I studied Computer Science and Engineering at International Islamic University Chittagong, and got serious about mobile through EDGE’s six-month Flutter program. Along the way I won a mobile app development competition, made the Top 20 at the WebXtreme hackathon with Team Anilon, and solved 400+ problems on online judges.</p>
+          <p>At Marriage Care BD I build the admin backend and REST APIs in a four-person team, and handle project management to keep frontend and backend moving together. I also like helping others grow: I’ve mentored 40+ students in Flutter as a teaching assistant, and I co-founded Compete With Hikmah, a 650+ member community that helps students find competitions.</p>
+        </div>
+
+        <hr class="about-rule" data-about-reveal>
+
+        <!-- ✏️ EDIT: what you're best at (short lines read best) -->
+        <section class="strengths" aria-labelledby="strengths-title" data-about-reveal>
+          <h3 class="about-heading" id="strengths-title">Core strengths</h3>
+          <ul class="strength-list">
+            <li>Cross-platform apps in Flutter</li>
+            <li>Clean Architecture with Riverpod and GetX</li>
+            <li>REST APIs with FastAPI and PostgreSQL</li>
+            <li>Backends on Supabase and Firebase</li>
+            <li>Speech-to-text with speaker diarization</li>
+            <li>Mentoring and leading teams</li>
+          </ul>
+        </section>
+
+        <hr class="about-rule" data-about-reveal>
+
+        <!-- ✏️ EDIT: your experience, most recent first -->
+        <section class="experience-section" aria-labelledby="experience-title" data-about-reveal>
+          <h3 class="about-heading" id="experience-title">Where I’ve worked</h3>
+          <ol class="experience">
+            <li><span class="exp-role">Backend &amp; Admin Developer</span><span class="exp-company">Marriage Care BD</span><span class="exp-years">2026 — Now</span></li>
+            <li><span class="exp-role">Mobile Developer</span><span class="exp-company">Blood Care, with CodersLab</span><span class="exp-years">2025</span></li>
+            <li><span class="exp-role">Teaching Assistant</span><span class="exp-company">IIUC</span><span class="exp-years">2025</span></li>
+          </ol>
+        </section>
+
+        <hr class="about-rule" data-about-reveal>
+
+        <section class="experience-section" aria-labelledby="leadership-title" data-about-reveal>
+          <h3 class="about-heading" id="leadership-title">Leadership &amp; learning</h3>
+          <ol class="experience">
+            <li><span class="exp-role">Vice Chair</span><span class="exp-company">DES-IIUC</span><span class="exp-years">2026 — Now</span></li>
+            <li><span class="exp-role">Co-founder</span><span class="exp-company">Compete With Hikmah</span><span class="exp-years">2025 — Now</span></li>
+            <li><span class="exp-role">BSc in Computer Science &amp; Engineering</span><span class="exp-company">IIUC</span><span class="exp-years">2022 — 2026</span></li>
+            <li><span class="exp-role">Mobile App Development (Flutter)</span><span class="exp-company">EDGE Bangladesh</span><span class="exp-years">2024</span></li>
+          </ol>
+        </section>
+      </article>
+    </div>
+
+    <div class="about-fade" aria-hidden="true"></div>
+
+    <!-- ✏️ EDIT: same links as the bottom of the home page -->
+    <nav class="about-pills" aria-label="Get in touch" data-about-reveal>
+      <a class="chip" href="mailto:amishahriar27@gmail.com">
+        Email me
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+      <a class="chip" href="assets/resume.pdf" target="_blank" rel="noopener">
+        Résumé
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+      <a class="chip" href="https://www.linkedin.com/in/md-shahriar-alam-3a4467291/" target="_blank" rel="noopener">
+        LinkedIn
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </nav>
+
+    <button class="about-close" type="button" aria-label="Close" autofocus>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg>
+    </button>
+  </dialog>
+</body>
+</html>
